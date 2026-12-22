@@ -6,7 +6,7 @@ Use npkill from Node.js to scan directories, measure disk usage and delete paths
 npm install npkill rxjs
 ```
 
-npkill is an ES module. It requires Node.js 20.19 or later and RxJS `^7.8.2` as a peer dependency. Import `Npkill` and the documented types from `npkill`, not internal package paths.
+npkill is an ES module. It requires Node.js 24 or later and RxJS `^7.8.2` as a peer dependency. Import `Npkill` and the documented types from `npkill`, not internal package paths.
 
 ## Example
 
